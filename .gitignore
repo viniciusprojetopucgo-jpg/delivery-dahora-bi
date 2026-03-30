@@ -1,0 +1,21 @@
+# Python - arquivos temporários
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+env/
+
+# Docker
+.dockerignore
+
+# IDEs (VS Code)
+.vscode/
+
+# Dados e Logs
+*.csv
+*.log
+data/
+
+# Segurança (caso você venha a usar)
+.env
